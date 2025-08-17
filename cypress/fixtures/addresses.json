@@ -1,0 +1,46 @@
+{
+  "validAddresses": [
+    {
+      "id": 1,
+      "type": "shipping",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john@example.com",
+      "phone": "1234567890",
+      "street": "123 Main St",
+      "street2": "Apt 4B",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10001",
+      "country": "United States",
+      "isDefault": true
+    },
+    {
+      "id": 2,
+      "type": "billing",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john@example.com",
+      "phone": "1234567890",
+      "street": "456 Business Ave",
+      "street2": "Suite 200",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10002",
+      "country": "United States",
+      "isDefault": false
+    }
+  ],
+  "testAddress": {
+    "firstName": "Test",
+    "lastName": "User",
+    "email": "test@example.com",
+    "phone": "5559998888",
+    "street": "999 Test Street",
+    "street2": "Unit 999",
+    "city": "Test City",
+    "state": "TS",
+    "zipCode": "99999",
+    "country": "United States"
+  }
+}

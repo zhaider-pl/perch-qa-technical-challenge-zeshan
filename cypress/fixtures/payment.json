@@ -1,0 +1,24 @@
+{
+  "validCards": [
+    {
+      "id": 1,
+      "type": "Visa",
+      "number": "4111111111111111",
+      "expiryMonth": "12",
+      "expiryYear": "2025",
+      "cvv": "123",
+      "cardholderName": "John Doe",
+      "isDefault": true
+    },
+    {
+      "id": 2,
+      "type": "Mastercard",
+      "number": "5555555555554444",
+      "expiryMonth": "08",
+      "expiryYear": "2026",
+      "cvv": "456",
+      "cardholderName": "Jane Smith",
+      "isDefault": false
+    }
+  ]
+}

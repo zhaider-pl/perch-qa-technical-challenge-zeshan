@@ -21,7 +21,7 @@ module.exports = defineConfig({
       return config;
     },
     specPattern: 'cypress/integration/**/*.feature',
-    baseUrl: 'http://localhost:3000/',
+    baseUrl: 'http://localhost:3000',
     supportFile: 'cypress/support/e2e.js',
     video: false,
     screenshotOnRunFailure: true,

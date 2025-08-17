@@ -1,0 +1,28 @@
+{
+  "common": {
+    "timeouts": {
+      "short": 5000,
+      "medium": 10000,
+      "long": 30000
+    },
+    "retries": 2
+  },
+  "search": {
+    "validProduct": "Premium Leather Watch",
+    "invalidProduct": "nonexistentproduct123",
+    "partialMatch": "Watch"
+  },
+  "quantities": {
+    "testValues": [1, 2, 3, 4, 5],
+    "default": 1,
+    "small": 2,
+    "medium": 3,
+    "large": 4,
+    "extraLarge": 5
+  },
+  "currency": {
+    "symbol": "$",
+    "code": "USD",
+    "name": "US Dollar"
+  }
+}

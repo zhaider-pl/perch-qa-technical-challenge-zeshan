@@ -1,0 +1,22 @@
+{
+  "validUsers": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "password123",
+      "phone": "1234567890",
+      "isLoggedIn": true,
+      "profileComplete": true
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "password": "password456",
+      "phone": "0987654321",
+      "isLoggedIn": false,
+      "profileComplete": false
+    }
+  ]
+}
